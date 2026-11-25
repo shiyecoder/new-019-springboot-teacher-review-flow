@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>人事复审 · 职称评审系统设计稿</title>
+<link rel="stylesheet" href="base.css">
+<style></style>
+</head>
+<body>
+
+<div class="shell">
+  <aside class="side ">
+    <div class="logo"><span class="mark">评</span><span>职称评审<small>REVIEW &amp; SCORE</small></span></div>
+    <nav class="nav"><div class="item"><a href="admin-dashboard.html">工作台</a></div>
+<div class="item"><a href="hr-notice.html">评审通知</a></div>
+<div class="item"><a href="college-audit.html">学院初审</a></div>
+<div class="item on"><a href="hr-audit.html">人事复审</a></div>
+<div class="item"><a href="hr-draw.html">专家抽取</a></div>
+<div class="item"><a href="hr-result.html">结果汇总</a></div>
+<div class="group">系统管理</div>
+<div class="item"><a href="system-users.html">用户与角色</a></div>
+<div class="item"><a href="system-roles.html">角色与菜单</a></div>
+<div class="group">内容与审计</div>
+<div class="item"><a href="teacher-home.html">公告与通知</a></div></nav>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="crumb">职称评审 / <b>人事复审</b></div>
+      <div class="chip">2026 年度职称评审 · 第一批</div>
+      <div class="spacer"></div>
+      <div class="who"><img class="ava" src="../../uploads/seed/avatar/01.jpg" alt=""><span>张启明</span></div>
+    </header>
+    <div class="content">
+<div class="page-head"><div><h1>人事复审</h1><p>学院初审通过的材料进入人事处复审，可勾选批量通过；异常件需抽查原件</p></div><div class="right"><button class="btn ghost">批量退回</button><button class="btn primary">批量通过</button></div></div>
+<div class="card">
+  <div class="filters">
+    <div class="field"><label>所属学院</label><div class="sel">全部学院</div></div>
+    <div class="field"><label>复审状态</label><div class="sel">待审</div></div>
+    <div class="field"><label>申报周期</label><div class="in" style="width:260px">2026-09-01 至 2026-09-30</div></div>
+    <div class="field"><label>&nbsp;</label><button class="btn primary">查询</button></div>
+  </div>
+  <table>
+    <thead><tr><th class="ctr" style="width:44px"><input type="checkbox" checked></th><th>申报人</th><th>申报职称</th><th>提交时间</th><th>学院结论</th><th class="num">预检分</th><th>复审状态</th><th style="width:140px">操作</th></tr></thead>
+    <tbody><tr>
+      <td class="ctr"><input type="checkbox" checked></td>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/09.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">孙浩然</b><div class="sub">数学与统计学院</div></div></div></td>
+      <td><span class="pill brand">副教授</span></td>
+      <td class="nums">2026-09-15</td>
+      <td><span class="pill success">学院已通过</span></td>
+      <td><span class="nums">90</span></td>
+      <td><span class="pill warning">待审</span></td>
+      <td><span class="lnk">复审</span><span class="lnk">原件抽查</span></td>
+    </tr><tr>
+      <td class="ctr"><input type="checkbox" checked></td>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/02.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">周雅琴</b><div class="sub">马克思主义学院</div></div></div></td>
+      <td><span class="pill brand">教授</span></td>
+      <td class="nums">2026-09-14</td>
+      <td><span class="pill success">学院已通过</span></td>
+      <td><span class="nums">97</span></td>
+      <td><span class="pill warning">待审</span></td>
+      <td><span class="lnk">复审</span><span class="lnk">原件抽查</span></td>
+    </tr><tr>
+      <td class="ctr"><input type="checkbox" checked></td>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/06.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">王慧敏</b><div class="sub">文学院</div></div></div></td>
+      <td><span class="pill brand">副教授</span></td>
+      <td class="nums">2026-09-18</td>
+      <td><span class="pill success">学院已通过</span></td>
+      <td><span class="nums">92</span></td>
+      <td><span class="pill warning">待审</span></td>
+      <td><span class="lnk">复审</span><span class="lnk">原件抽查</span></td>
+    </tr><tr>
+      <td class="ctr"><input type="checkbox" ></td>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/05.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">陈立群</b><div class="sub">物理学院</div></div></div></td>
+      <td><span class="pill brand">教授</span></td>
+      <td class="nums">2026-09-10</td>
+      <td><span class="pill success">学院已通过</span></td>
+      <td><span class="nums">94</span></td>
+      <td><span class="pill success">已通过</span></td>
+      <td><span class="lnk">复审</span><span class="lnk">原件抽查</span></td>
+    </tr><tr>
+      <td class="ctr"><input type="checkbox" ></td>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/08.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">郑海燕</b><div class="sub">化学学院</div></div></div></td>
+      <td><span class="pill brand">副教授</span></td>
+      <td class="nums">2026-09-08</td>
+      <td><span class="pill success">学院已通过</span></td>
+      <td><span class="nums">72</span></td>
+      <td><span class="pill danger">已退回</span></td>
+      <td><span class="lnk">复审</span><span class="lnk">原件抽查</span></td>
+    </tr></tbody>
+  </table>
+  <div class="pager"><span>共 92 条</span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">›</span><span>10 条/页</span></div>
+</div>
+
+    </div>
+  </div>
+</div>
+</body></html>

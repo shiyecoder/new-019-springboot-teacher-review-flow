@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>角色与菜单 · 职称评审系统设计稿</title>
+<link rel="stylesheet" href="base.css">
+<style></style>
+<style>
+.tree{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tn{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;height:38px;padding:0 12px;font-size:13px}
+.tn-dis{display:flex;align-items:center;height:38px;padding:0 12px;font-size:13px;color:var(--t4);
+  border:1px dashed var(--line);border-radius:8px;background:#fafbfd}
+</style></head>
+<body>
+
+<div class="shell">
+  <aside class="side ">
+    <div class="logo"><span class="mark">评</span><span>职称评审<small>REVIEW &amp; SCORE</small></span></div>
+    <nav class="nav"><div class="item"><a href="admin-dashboard.html">工作台</a></div>
+<div class="item"><a href="hr-notice.html">评审通知</a></div>
+<div class="item"><a href="college-audit.html">学院初审</a></div>
+<div class="item"><a href="hr-audit.html">人事复审</a></div>
+<div class="item"><a href="hr-draw.html">专家抽取</a></div>
+<div class="item"><a href="hr-result.html">结果汇总</a></div>
+<div class="group">系统管理</div>
+<div class="item"><a href="system-users.html">用户与角色</a></div>
+<div class="item on"><a href="system-roles.html">角色与菜单</a></div>
+<div class="group">内容与审计</div>
+<div class="item"><a href="teacher-home.html">公告与通知</a></div></nav>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="crumb">职称评审 / <b>角色与菜单</b></div>
+      <div class="chip">2026 年度职称评审 · 第一批</div>
+      <div class="spacer"></div>
+      <div class="who"><img class="ava" src="../../uploads/seed/avatar/01.jpg" alt=""><span>张启明</span></div>
+    </header>
+    <div class="content">
+<div class="page-head"><div><h1>角色与菜单</h1><p>角色决定权限点，菜单按角色动态下发；「菜单管理」本身不参与分配</p></div><div class="right"><button class="btn primary">新增角色</button></div></div>
+<div class="card">
+  <table><thead><tr><th>角色</th><th>编码</th><th class="ctr">菜单数</th><th>授权范围</th><th style="width:150px">操作</th></tr></thead>
+  <tbody><tr><td><b style="color:var(--t1)">系统管理员</b><div class="sub">admin</div></td>
+      <td><span class="pill brand">系统管理员</span></td><td class="ctr nums">32</td>
+      <td>全部菜单<div class="sub">拥有全部权限点</div></td>
+      <td><span class="lnk">分配菜单</span><span class="lnk">编辑</span></td></tr><tr><td><b style="color:var(--t1)">人事处</b><div class="sub">hr</div></td>
+      <td><span class="pill info">人事处</span></td><td class="ctr nums">24</td>
+      <td>复审/抽取/公示<div class="sub">不含系统管理</div></td>
+      <td><span class="lnk">分配菜单</span><span class="lnk">编辑</span></td></tr><tr><td><b style="color:var(--t1)">学院初审员</b><div class="sub">college</div></td>
+      <td><span class="pill success">学院初审员</span></td><td class="ctr nums">8</td>
+      <td>初审与本院统计<div class="sub">仅本学院数据</div></td>
+      <td><span class="lnk">分配菜单</span><span class="lnk">编辑</span></td></tr><tr><td><b style="color:var(--t1)">评审专家</b><div class="sub">expert</div></td>
+      <td><span class="pill warning">评审专家</span></td><td class="ctr nums">5</td>
+      <td>我的评审任务<div class="sub">仅本人任务</div></td>
+      <td><span class="lnk">分配菜单</span><span class="lnk">编辑</span></td></tr><tr><td><b style="color:var(--t1)">申报教师</b><div class="sub">teacher</div></td>
+      <td><span class="pill default">申报教师</span></td><td class="ctr nums">7</td>
+      <td>申报与结果<div class="sub">仅本人数据</div></td>
+      <td><span class="lnk">分配菜单</span><span class="lnk">编辑</span></td></tr></tbody></table>
+</div>
+<div class="card">
+  <div class="card-head"><h2>为「学院初审员」分配菜单</h2><div class="right">勾选后立即生效</div></div>
+  <div class="tree">
+    <label class="tn"><input type="checkbox" checked> 工作台</label>
+    <label class="tn"><input type="checkbox" checked> 学院初审</label>
+    <label class="tn"><input type="checkbox" checked> 评审通知（只读）</label>
+    <label class="tn"><input type="checkbox" checked> 学院统计</label>
+    <label class="tn"><input type="checkbox"> 人事复审</label>
+    <label class="tn"><input type="checkbox"> 专家抽取</label>
+    <label class="tn"><input type="checkbox"> 结果汇总</label>
+    <div class="tn-dis">菜单管理（隐藏，不参与分配）</div>
+  </div>
+  <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:14px">
+    <button class="btn ghost">取消</button><button class="btn primary">保存分配</button>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+</body></html>

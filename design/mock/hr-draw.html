@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>专家抽取 · 职称评审系统设计稿</title>
+<link rel="stylesheet" href="base.css">
+<style></style>
+<style>
+.split{display:grid;grid-template-columns:1fr 300px;gap:22px}
+.exs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ex{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:8px;padding:10px}
+.ex img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.ex b{color:var(--t1);font-weight:500;font-size:14px}
+.ex .pill{margin-left:auto}
+.note{font-size:12px;color:var(--t3);line-height:20px;background:#f7f9fc;border-radius:8px;padding:10px 12px;margin-top:14px}
+.sidebox{border-left:1px solid var(--line);padding-left:20px}
+</style></head>
+<body>
+
+<div class="shell">
+  <aside class="side ">
+    <div class="logo"><span class="mark">评</span><span>职称评审<small>REVIEW &amp; SCORE</small></span></div>
+    <nav class="nav"><div class="item"><a href="admin-dashboard.html">工作台</a></div>
+<div class="item"><a href="hr-notice.html">评审通知</a></div>
+<div class="item"><a href="college-audit.html">学院初审</a></div>
+<div class="item"><a href="hr-audit.html">人事复审</a></div>
+<div class="item on"><a href="hr-draw.html">专家抽取</a></div>
+<div class="item"><a href="hr-result.html">结果汇总</a></div>
+<div class="group">系统管理</div>
+<div class="item"><a href="system-users.html">用户与角色</a></div>
+<div class="item"><a href="system-roles.html">角色与菜单</a></div>
+<div class="group">内容与审计</div>
+<div class="item"><a href="teacher-home.html">公告与通知</a></div></nav>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="crumb">职称评审 / <b>专家抽取</b></div>
+      <div class="chip">2026 副教授评审 · 副高</div>
+      <div class="spacer"></div>
+      <div class="who"><img class="ava" src="../../uploads/seed/avatar/01.jpg" alt=""><span>张启明</span></div>
+    </header>
+    <div class="content">
+<div class="page-head"><div><h1>专家抽取</h1><p>按申报领域随机抽取 3–5 名专家，系统自动排除与申报人同单位的专家</p></div><div class="right"></div></div>
+<div class="card">
+  <div class="filters">
+    <div class="field"><label>评审通知</label><div class="sel">2026 副教授评审（副高）</div></div>
+    <div class="field"><label>待抽申报人</label><div class="sel">孙浩然 · 数学与统计学院</div></div>
+    <div class="field"><label>抽取人数</label><div class="in" style="width:120px">5</div></div>
+    <div class="field"><label>&nbsp;</label><button class="btn accent">随机抽取</button></div>
+  </div>
+  <div class="split">
+    <div>
+      <div class="card-head"><h2>本次抽中专家</h2><div class="right">已回避 1 人（同单位）</div></div>
+      <div class="exs"><div class="ex">
+      <img src="../../uploads/seed/avatar/05.jpg" alt="">
+      <div><b>陈立群</b><div class="sub">物理学院 · 教授</div><div class="sub">物理学 / 材料</div></div>
+      <span class="pill success">可抽</span>
+    </div><div class="ex">
+      <img src="../../uploads/seed/avatar/08.jpg" alt="">
+      <div><b>郑海燕</b><div class="sub">化学学院 · 教授</div><div class="sub">化学 / 化工</div></div>
+      <span class="pill success">可抽</span>
+    </div><div class="ex">
+      <img src="../../uploads/seed/avatar/02.jpg" alt="">
+      <div><b>周雅琴</b><div class="sub">马克思主义学院 · 教授</div><div class="sub">教育学 / 思政</div></div>
+      <span class="pill success">可抽</span>
+    </div><div class="ex">
+      <img src="../../uploads/seed/avatar/07.jpg" alt="">
+      <div><b>赵文倩</b><div class="sub">外国语学院 · 教授</div><div class="sub">外国语言文学</div></div>
+      <span class="pill danger">回避</span>
+    </div><div class="ex">
+      <img src="../../uploads/seed/avatar/10.jpg" alt="">
+      <div><b>吴敏</b><div class="sub">文学院 · 副教授</div><div class="sub">中国语言文学</div></div>
+      <span class="pill success">可抽</span>
+    </div><div class="ex">
+      <img src="../../uploads/seed/avatar/04.jpg" alt="">
+      <div><b>刘志远</b><div class="sub">计算机学院 · 副教授</div><div class="sub">计算机 / 软件</div></div>
+      <span class="pill success">可抽</span>
+    </div></div>
+      <div class="note">抽取规则：按「评审领域」匹配 → 排除申报人所属学院 → 排除不可抽状态 → 随机取 5 人。抽取结果落库后不可更改，如需调整请作废本次抽取后重新抽取。</div>
+    </div>
+    <div class="sidebox">
+      <div class="card-head"><h2>专家库概览</h2></div>
+      <div class="bar-h"><span style="width:70px">可抽取</span><span class="track"><i style="width:78%"></i></span><span class="nums">28</span></div>
+      <div class="bar-h"><span style="width:70px">已满额</span><span class="track"><i style="width:14%;background:var(--warn)"></i></span><span class="nums">5</span></div>
+      <div class="bar-h"><span style="width:70px">停用</span><span class="track"><i style="width:6%;background:var(--t4)"></i></span><span class="nums">2</span></div>
+      <div class="note" style="margin-top:12px">共 35 位专家，覆盖 12 个一级学科。专家每年最多承担 6 份评审任务。</div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>用户管理 · 职称评审系统设计稿</title>
+<link rel="stylesheet" href="base.css">
+<style></style>
+</head>
+<body>
+
+<div class="shell">
+  <aside class="side ">
+    <div class="logo"><span class="mark">评</span><span>职称评审<small>REVIEW &amp; SCORE</small></span></div>
+    <nav class="nav"><div class="item"><a href="admin-dashboard.html">工作台</a></div>
+<div class="item"><a href="hr-notice.html">评审通知</a></div>
+<div class="item"><a href="college-audit.html">学院初审</a></div>
+<div class="item"><a href="hr-audit.html">人事复审</a></div>
+<div class="item"><a href="hr-draw.html">专家抽取</a></div>
+<div class="item"><a href="hr-result.html">结果汇总</a></div>
+<div class="group">系统管理</div>
+<div class="item on"><a href="system-users.html">用户与角色</a></div>
+<div class="item"><a href="system-roles.html">角色与菜单</a></div>
+<div class="group">内容与审计</div>
+<div class="item"><a href="teacher-home.html">公告与通知</a></div></nav>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="crumb">职称评审 / <b>用户管理</b></div>
+      <div class="chip">2026 年度职称评审 · 第一批</div>
+      <div class="spacer"></div>
+      <div class="who"><img class="ava" src="../../uploads/seed/avatar/01.jpg" alt=""><span>张启明</span></div>
+    </header>
+    <div class="content">
+<div class="page-head"><div><h1>用户管理</h1><p>账号与角色绑定，角色决定可访问的菜单与按钮权限</p></div><div class="right"><button class="btn ghost">导入</button><button class="btn primary">新增用户</button></div></div>
+<div class="card">
+  <div class="filters">
+    <div class="field"><label>所属学院</label><div class="sel">全部学院</div></div>
+    <div class="field"><label>角色</label><div class="sel">全部角色</div></div>
+    <div class="field"><label>关键字</label><div class="in" style="color:var(--t4)">姓名 / 账号 / 手机号</div></div>
+    <div class="field"><label>&nbsp;</label><button class="btn primary">查询</button></div>
+  </div>
+  <table><thead><tr><th>账号</th><th>所属单位</th><th>角色</th><th>手机号</th><th>状态</th><th style="width:190px">操作</th></tr></thead>
+  <tbody><tr><td><div class="avatar-cell"><img src="../../uploads/seed/avatar/06.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">王慧敏</b><div class="sub">teacher01</div></div></div></td>
+      <td>文学院</td><td><span class="pill brand">申报教师</span></td><td class="nums">138****2145</td>
+      <td><span class="pill success">正常</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">重置密码</span><span class="lnk red">禁用</span></td></tr><tr><td><div class="avatar-cell"><img src="../../uploads/seed/avatar/03.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">李文博</b><div class="sub">college01</div></div></div></td>
+      <td>文学院</td><td><span class="pill brand">学院初审员</span></td><td class="nums">139****8820</td>
+      <td><span class="pill success">正常</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">重置密码</span><span class="lnk red">禁用</span></td></tr><tr><td><div class="avatar-cell"><img src="../../uploads/seed/avatar/01.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">张启明</b><div class="sub">hr01</div></div></div></td>
+      <td>人事处</td><td><span class="pill brand">人事处</span></td><td class="nums">137****6602</td>
+      <td><span class="pill success">正常</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">重置密码</span><span class="lnk red">禁用</span></td></tr><tr><td><div class="avatar-cell"><img src="../../uploads/seed/avatar/05.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">陈立群</b><div class="sub">expert01</div></div></div></td>
+      <td>物理学院</td><td><span class="pill brand">评审专家</span></td><td class="nums">136****3391</td>
+      <td><span class="pill success">正常</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">重置密码</span><span class="lnk red">禁用</span></td></tr><tr><td><div class="avatar-cell"><img src="../../uploads/seed/avatar/04.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">刘志远</b><div class="sub">teacher07</div></div></div></td>
+      <td>计算机学院</td><td><span class="pill brand">申报教师</span></td><td class="nums">135****9028</td>
+      <td><span class="pill success">正常</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">重置密码</span><span class="lnk red">禁用</span></td></tr><tr><td><div class="avatar-cell"><img src="../../uploads/seed/avatar/10.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">吴敏</b><div class="sub">teacher12</div></div></div></td>
+      <td>文学院</td><td><span class="pill brand">申报教师</span></td><td class="nums">133****4471</td>
+      <td><span class="pill default">禁用</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">重置密码</span><span class="lnk red">启用</span></td></tr></tbody></table>
+  <div class="pager"><span>共 186 条</span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">3</span><span class="pg">›</span><span>10 条/页</span></div>
+</div>
+
+    </div>
+  </div>
+</div>
+</body></html>

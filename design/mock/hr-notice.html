@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>评审通知管理 · 职称评审系统设计稿</title>
+<link rel="stylesheet" href="base.css">
+<style></style>
+</head>
+<body>
+
+<div class="shell">
+  <aside class="side ">
+    <div class="logo"><span class="mark">评</span><span>职称评审<small>REVIEW &amp; SCORE</small></span></div>
+    <nav class="nav"><div class="item"><a href="admin-dashboard.html">工作台</a></div>
+<div class="item on"><a href="hr-notice.html">评审通知</a></div>
+<div class="item"><a href="college-audit.html">学院初审</a></div>
+<div class="item"><a href="hr-audit.html">人事复审</a></div>
+<div class="item"><a href="hr-draw.html">专家抽取</a></div>
+<div class="item"><a href="hr-result.html">结果汇总</a></div>
+<div class="group">系统管理</div>
+<div class="item"><a href="system-users.html">用户与角色</a></div>
+<div class="item"><a href="system-roles.html">角色与菜单</a></div>
+<div class="group">内容与审计</div>
+<div class="item"><a href="teacher-home.html">公告与通知</a></div></nav>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="crumb">职称评审 / <b>评审通知</b></div>
+      <div class="chip">2026 年度职称评审 · 第一批</div>
+      <div class="spacer"></div>
+      <div class="who"><img class="ava" src="../../uploads/seed/avatar/01.jpg" alt=""><span>张启明</span></div>
+    </header>
+    <div class="content">
+<div class="page-head"><div><h1>评审通知管理</h1><p>一个通知对应一批评审，名额与申报条件在此维护</p></div><div class="right"><button class="btn ghost">导出</button><button class="btn primary">新建评审通知</button></div></div>
+<div class="card">
+  <div class="filters">
+    <div class="field"><label>职称级别</label><div class="sel">全部级别</div></div>
+    <div class="field"><label>评审状态</label><div class="sel">全部状态</div></div>
+    <div class="field"><label>申报截止</label><div class="in" style="width:260px;color:var(--t4)">2026-01-01 至 2026-12-31</div></div>
+    <div class="field"><label>&nbsp;</label><button class="btn primary">查询</button></div>
+    <div class="field"><label>&nbsp;</label><button class="btn ghost">重置</button></div>
+  </div>
+  <table>
+    <thead><tr><th style="width:84px">封面</th><th>通知标题</th><th>级别</th><th class="ctr">名额</th><th>申报周期</th><th>状态</th><th>名额使用</th><th style="width:150px">操作</th></tr></thead>
+    <tbody><tr>
+      <td><img class="tbl-thumb" src="../../uploads/seed/notice/01.jpg" alt=""></td>
+      <td class="title-cell"><b>2026 年度教师职称评审工作通知（第一批）</b><div class="sub">编号 ZC-2026-001 · 面向全校教师</div></td>
+      <td><span class="pill brand">正高级</span></td>
+      <td class="ctr nums">28</td>
+      <td class="nums">2026-09-01<div class="sub">至 2026-09-30</div></td>
+      <td><span class="pill warning">申报中</span></td>
+      <td><span class="bar"><i class="" style="width:49%"></i></span> <span class="nums sub">92/186</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">名额</span><span class="lnk red">结束</span></td>
+    </tr><tr>
+      <td><img class="tbl-thumb" src="../../uploads/seed/notice/02.jpg" alt=""></td>
+      <td class="title-cell"><b>2026 年度副教授职称评审申报通知</b><div class="sub">编号 ZC-2026-002 · 面向全校教师</div></td>
+      <td><span class="pill brand">副高级</span></td>
+      <td class="ctr nums">96</td>
+      <td class="nums">2026-09-05<div class="sub">至 2026-10-08</div></td>
+      <td><span class="pill info">评审中</span></td>
+      <td><span class="bar"><i class="warn" style="width:100%"></i></span> <span class="nums sub">186/186</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">名额</span><span class="lnk red">结束</span></td>
+    </tr><tr>
+      <td><img class="tbl-thumb" src="../../uploads/seed/notice/03.jpg" alt=""></td>
+      <td class="title-cell"><b>2026 年度讲师职称认定工作安排</b><div class="sub">编号 ZC-2026-003 · 面向全校教师</div></td>
+      <td><span class="pill brand">中级</span></td>
+      <td class="ctr nums">60</td>
+      <td class="nums">2026-10-10<div class="sub">至 2026-11-10</div></td>
+      <td><span class="pill warning">申报中</span></td>
+      <td><span class="bar"><i class="" style="width:68%"></i></span> <span class="nums sub">41/60</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">名额</span><span class="lnk red">结束</span></td>
+    </tr><tr>
+      <td><img class="tbl-thumb" src="../../uploads/seed/notice/04.jpg" alt=""></td>
+      <td class="title-cell"><b>2025 年度职称评审结果公示</b><div class="sub">编号 ZC-2026-004 · 面向全校教师</div></td>
+      <td><span class="pill brand">正高级</span></td>
+      <td class="ctr nums">24</td>
+      <td class="nums">2025-11-20<div class="sub">至 2025-12-20</div></td>
+      <td><span class="pill default">已结束</span></td>
+      <td><span class="bar"><i class="warn" style="width:100%"></i></span> <span class="nums sub">24/24</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">名额</span><span class="lnk red">结束</span></td>
+    </tr><tr>
+      <td><img class="tbl-thumb" src="../../uploads/seed/notice/05.jpg" alt=""></td>
+      <td class="title-cell"><b>2025 年度实验技术人员职称评审通知</b><div class="sub">编号 ZC-2026-005 · 面向全校教师</div></td>
+      <td><span class="pill brand">副高级</span></td>
+      <td class="ctr nums">12</td>
+      <td class="nums">2025-10-08<div class="sub">至 2025-11-08</div></td>
+      <td><span class="pill default">已结束</span></td>
+      <td><span class="bar"><i class="warn" style="width:100%"></i></span> <span class="nums sub">12/12</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">名额</span><span class="lnk red">结束</span></td>
+    </tr><tr>
+      <td><img class="tbl-thumb" src="../../uploads/seed/notice/06.jpg" alt=""></td>
+      <td class="title-cell"><b>2027 年度职称评审预备通知</b><div class="sub">编号 ZC-2026-006 · 面向全校教师</div></td>
+      <td><span class="pill brand">正高级</span></td>
+      <td class="ctr nums">30</td>
+      <td class="nums">2027-03-01<div class="sub">至 2027-03-31</div></td>
+      <td><span class="pill default">未开始</span></td>
+      <td><span class="bar"><i class="" style="width:0%"></i></span> <span class="nums sub">0/0</span></td>
+      <td><span class="lnk">编辑</span><span class="lnk">名额</span><span class="lnk red">结束</span></td>
+    </tr></tbody>
+  </table>
+  <div class="pager"><span>共 6 条</span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">›</span><span>10 条/页</span></div>
+</div>
+
+    </div>
+  </div>
+</div>
+</body></html>

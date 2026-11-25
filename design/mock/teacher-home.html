@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>教师门户首页 · 职称评审系统设计稿</title>
+<link rel="stylesheet" href="base.css">
+<style>
+.nlist .nrow{display:flex;align-items:center;gap:10px;height:40px;border-bottom:1px solid #f2eee5;font-size:13px}
+.nlist .nrow span:nth-child(2){flex:1;color:var(--t2)}
+.note{font-size:12px;color:var(--t3);line-height:20px;background:#faf8f4;border-radius:8px;padding:10px 12px}
+.bar-h .track{background:#efe9dc}
+.steps .line{background:#ece6d9}
+</style>
+</head>
+<body>
+
+<div class="portal">
+  <header class="pnav">
+    <div class="brand"><span style="width:26px;height:26px;border-radius:6px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:14px;font-family:sans-serif">评</span>职称评审服务</div>
+    <a href="teacher-home.html" class="on">首页</a><a href="teacher-apply.html" class="">在线填报</a><a href="teacher-result.html" class="">评审结果</a><a href="hr-notice.html" class="">通知公告</a>
+    <div class="spacer"></div>
+    <div class="who" style="margin-left:auto;display:flex;align-items:center;gap:8px">
+      <img class="ava" src="../../uploads/seed/avatar/06.jpg" alt=""><span style="font-size:13px">王慧敏 · 文学院</span>
+    </div>
+  </header>
+  
+<div class="pbody">
+  <div class="hero" style="margin-bottom:20px">
+    <img class="cover" src="../../uploads/seed/notice/01.jpg" alt="">
+    <div class="txt" style="flex:1">
+      <span class="pill accent">申报中</span>
+      <h2 style="margin-top:8px">2026 年度教师职称评审工作通知（第一批）</h2>
+      <p>申报周期 2026-09-01 至 2026-09-30 · 正高级名额 28 个 · 面向全校在编在岗教师<br>
+         请按《教师职称评审条件（2026 修订）》准备材料，系统将自动校验学历年限与课时量。</p>
+      <div style="display:flex;gap:10px;margin-top:12px">
+        <button class="btn accent">立即申报</button>
+        <button class="btn ghost">查看申报条件</button>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="background:#fff;border:1px solid #eee7d9">
+    <div class="card-head"><h2>我的申报进度</h2><div class="right">申报编号 SQ-2026-0042</div></div>
+    <div class="steps" style="margin:6px 0 18px">
+      <div class="st done"><span class="dot-s">✓</span>提交材料</div><div class="line done"></div>
+      <div class="st done"><span class="dot-s">✓</span>学院初审</div><div class="line done"></div>
+      <div class="st now"><span class="dot-s">3</span>人事复审</div><div class="line"></div>
+      <div class="st"><span class="dot-s">4</span>专家评审</div><div class="line"></div>
+      <div class="st"><span class="dot-s">5</span>结果公示</div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;font-size:13px">
+      <div><span class="mini">当前节点</span><div style="color:var(--t1);font-weight:500">人事处复审中</div></div>
+      <div><span class="mini">学院初审意见</span><div style="color:var(--t1);font-weight:500">材料真实，同意上报</div></div>
+      <div><span class="mini">处理人</span><div style="color:var(--t1);font-weight:500">人事处 张启明</div></div>
+      <div><span class="mini">预计完成</span><div style="color:var(--t1);font-weight:500">2026-11-20</div></div>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-top:16px">
+    <div class="card" style="background:#fff;border:1px solid #eee7d9">
+      <div class="card-head"><h2>通知公告</h2><div class="right">全部 &gt;</div></div>
+      <div class="nlist">
+        <div class="nrow"><span class="pill brand">评审</span><span>关于做好 2026 年度职称评审材料归档的通知</span><span class="mini">10-26</span></div>
+        <div class="nrow"><span class="pill info">培训</span><span>职称申报系统操作培训（第三期）安排</span><span class="mini">10-21</span></div>
+        <div class="nrow"><span class="pill default">政策</span><span>《教师职称评审条件（2026 年修订）》解读</span><span class="mini">10-12</span></div>
+        <div class="nrow"><span class="pill success">公示</span><span>2025 年度职称评审通过人员名单公示</span><span class="mini">09-28</span></div>
+      </div>
+    </div>
+    <div class="card" style="background:#fff;border:1px solid #eee7d9">
+      <div class="card-head"><h2>我的材料</h2><div class="right">共 6 项</div></div>
+      <div class="bar-h"><span style="width:60px">论文</span><span class="track"><i style="width:100%"></i></span><span class="nums">3</span></div>
+      <div class="bar-h"><span style="width:60px">项目</span><span class="track"><i style="width:66%"></i></span><span class="nums">2</span></div>
+      <div class="bar-h"><span style="width:60px">获奖</span><span class="track"><i style="width:33%"></i></span><span class="nums">1</span></div>
+      <div class="note" style="margin-top:12px">材料完整性 100%，资格预检通过（学历年限 12 年 / 年均课时 386）。</div>
+    </div>
+  </div>
+</div>
+
+</div>
+</body></html>

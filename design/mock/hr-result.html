@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>评审结果汇总 · 职称评审系统设计稿</title>
+<link rel="stylesheet" href="base.css">
+<style></style>
+<style>.rank{width:22px;height:22px;border-radius:50%;background:var(--brand-100);color:var(--brand);display:inline-grid;place-items:center;font-size:12px;font-weight:600}</style></head>
+<body>
+
+<div class="shell">
+  <aside class="side ">
+    <div class="logo"><span class="mark">评</span><span>职称评审<small>REVIEW &amp; SCORE</small></span></div>
+    <nav class="nav"><div class="item"><a href="admin-dashboard.html">工作台</a></div>
+<div class="item"><a href="hr-notice.html">评审通知</a></div>
+<div class="item"><a href="college-audit.html">学院初审</a></div>
+<div class="item"><a href="hr-audit.html">人事复审</a></div>
+<div class="item"><a href="hr-draw.html">专家抽取</a></div>
+<div class="item on"><a href="hr-result.html">结果汇总</a></div>
+<div class="group">系统管理</div>
+<div class="item"><a href="system-users.html">用户与角色</a></div>
+<div class="item"><a href="system-roles.html">角色与菜单</a></div>
+<div class="group">内容与审计</div>
+<div class="item"><a href="teacher-home.html">公告与通知</a></div></nav>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="crumb">职称评审 / <b>结果汇总</b></div>
+      <div class="chip">2026 年度职称评审 · 第一批</div>
+      <div class="spacer"></div>
+      <div class="who"><img class="ava" src="../../uploads/seed/avatar/01.jpg" alt=""><span>张启明</span></div>
+    </header>
+    <div class="content">
+<div class="page-head"><div><h1>评审结果汇总</h1><p>分数汇总规则：去掉一个最高分与一个最低分后取平均，按平均分降序排名</p></div><div class="right"><button class="btn ghost">导出排名表</button><button class="btn accent">发起公示</button></div></div>
+<div class="metrics" style="margin-bottom:16px">
+  <div class="metric"><div class="icon">参</div><div><div class="value nums">92</div><div class="label">进入专家评审</div></div></div>
+  <div class="metric"><div class="icon green">评</div><div><div class="value nums">460</div><div class="label">已完成评审任务</div></div></div>
+  <div class="metric"><div class="icon acc">均</div><div><div class="value nums">84.62</div><div class="label">全体平均分</div></div></div>
+  <div class="metric"><div class="icon blue">名</div><div><div class="value nums">28</div><div class="label">拟通过名额</div></div></div>
+</div>
+<div class="card">
+  <div class="filters">
+    <div class="field"><label>评审通知</label><div class="sel">2026 副教授评审（副高）</div></div>
+    <div class="field"><label>所属学院</label><div class="sel">全部学院</div></div>
+    <div class="field"><label>结果</label><div class="sel">全部</div></div>
+    <div class="field"><label>&nbsp;</label><button class="btn primary">查询</button></div>
+  </div>
+  <table>
+    <thead><tr><th class="ctr" style="width:52px">排名</th><th>申报人</th><th>申报职称</th><th class="num">专家均分</th><th class="num">去极值均分</th><th class="num">最终得分</th><th class="ctr">结果</th><th style="width:150px">操作</th></tr></thead>
+    <tbody><tr>
+      <td class="ctr"><span class="rank">1</span></td>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/01.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">周雅琴</b><div class="sub">马克思主义学院</div></div></div></td>
+      <td><span class="pill brand">教授</span></td>
+      <td class="num nums">96.40</td>
+      <td class="num nums">94.80</td>
+      <td class="num nums" style="color:var(--accent);font-weight:600">95.60</td>
+      <td class="ctr"><span class="pill success">通过</span></td>
+      <td><span class="lnk">评分明细</span><span class="lnk">公示</span></td>
+    </tr><tr>
+      <td class="ctr"><span class="rank">2</span></td>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/02.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">陈立群</b><div class="sub">物理学院</div></div></div></td>
+      <td><span class="pill brand">教授</span></td>
+      <td class="num nums">94.20</td>
+      <td class="num nums">95.80</td>
+      <td class="num nums" style="color:var(--accent);font-weight:600">95.00</td>
+      <td class="ctr"><span class="pill success">通过</span></td>
+      <td><span class="lnk">评分明细</span><span class="lnk">公示</span></td>
+    </tr><tr>
+      <td class="ctr"><span class="rank">3</span></td>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/03.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">孙浩然</b><div class="sub">数学与统计学院</div></div></div></td>
+      <td><span class="pill brand">副教授</span></td>
+      <td class="num nums">90.60</td>
+      <td class="num nums">91.20</td>
+      <td class="num nums" style="color:var(--accent);font-weight:600">90.90</td>
+      <td class="ctr"><span class="pill success">通过</span></td>
+      <td><span class="lnk">评分明细</span><span class="lnk">公示</span></td>
+    </tr><tr>
+      <td class="ctr"><span class="rank">4</span></td>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/04.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">王慧敏</b><div class="sub">文学院</div></div></div></td>
+      <td><span class="pill brand">副教授</span></td>
+      <td class="num nums">88.40</td>
+      <td class="num nums">90.20</td>
+      <td class="num nums" style="color:var(--accent);font-weight:600">89.30</td>
+      <td class="ctr"><span class="pill success">通过</span></td>
+      <td><span class="lnk">评分明细</span><span class="lnk">公示</span></td>
+    </tr><tr>
+      <td class="ctr"><span class="rank">5</span></td>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/05.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">刘志远</b><div class="sub">计算机学院</div></div></div></td>
+      <td><span class="pill brand">副教授</span></td>
+      <td class="num nums">86.00</td>
+      <td class="num nums">84.60</td>
+      <td class="num nums" style="color:var(--accent);font-weight:600">85.30</td>
+      <td class="ctr"><span class="pill success">通过</span></td>
+      <td><span class="lnk">评分明细</span><span class="lnk">公示</span></td>
+    </tr><tr>
+      <td class="ctr"><span class="rank">6</span></td>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/06.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">赵文倩</b><div class="sub">外国语学院</div></div></div></td>
+      <td><span class="pill brand">教授</span></td>
+      <td class="num nums">83.20</td>
+      <td class="num nums">80.40</td>
+      <td class="num nums" style="color:var(--accent);font-weight:600">81.80</td>
+      <td class="ctr"><span class="pill danger">未通过</span></td>
+      <td><span class="lnk">评分明细</span><span class="lnk">公示</span></td>
+    </tr></tbody>
+  </table>
+  <div class="pager"><span>共 92 条</span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">3</span><span class="pg">›</span><span>10 条/页</span></div>
+</div>
+
+    </div>
+  </div>
+</div>
+</body></html>

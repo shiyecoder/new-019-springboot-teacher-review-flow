@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>评审结果 · 职称评审系统设计稿</title>
+<link rel="stylesheet" href="base.css">
+<style>
+.result{display:flex;gap:22px;align-items:center}
+.seal-big{width:96px;height:96px;border:3px solid var(--accent);border-radius:14px;display:grid;place-items:center;
+  color:var(--accent);font-family:'Songti SC',serif;font-size:22px;letter-spacing:2px;transform:rotate(-6deg);flex:0 0 96px}
+.mini{font-size:12px;color:var(--t3)}
+.v{font-size:16px;font-weight:600;color:var(--t1);margin-top:2px}
+.timeline{padding-left:6px}
+.tl{display:flex;gap:12px;padding:10px 0 10px 0;border-left:2px dashed #e6dfd0;margin-left:6px;padding-left:18px;position:relative}
+.tl .d{position:absolute;left:-7px;top:16px;width:10px;height:10px;border-radius:50%;background:var(--brand);border:2px solid #fff}
+.tl b{font-size:14px;color:var(--t1);font-weight:500}
+</style>
+</head>
+<body>
+
+<div class="portal">
+  <header class="pnav">
+    <div class="brand"><span style="width:26px;height:26px;border-radius:6px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:14px;font-family:sans-serif">评</span>职称评审服务</div>
+    <a href="teacher-home.html" class="">首页</a><a href="teacher-apply.html" class="">在线填报</a><a href="teacher-result.html" class="on">评审结果</a><a href="hr-notice.html" class="">通知公告</a>
+    <div class="who" style="margin-left:auto;display:flex;align-items:center;gap:8px">
+      <img class="ava" src="../../uploads/seed/avatar/06.jpg" alt=""><span style="font-size:13px">王慧敏 · 文学院</span>
+    </div>
+  </header>
+  
+<div class="pbody">
+  <div class="page-head"><div><h1 style="font-family:'Songti SC',serif">评审结果</h1><p>2026 年度教师职称评审（第一批） · 结果于 2026-11-20 公示</p></div></div>
+  <div class="card" style="background:#fff;border:1px solid #eee7d9;margin-bottom:16px">
+    <div class="result">
+      <div class="seal-big">通过</div>
+      <div style="flex:1">
+        <h2 style="font-family:'Songti SC',serif;font-size:20px;margin:0 0 6px;color:var(--t1)">恭喜，您已通过 2026 年度教授职称评审</h2>
+        <p class="mini" style="margin:0 0 12px">评审编号 ZC-2026-0007 · 公示期 2026-11-20 至 2026-11-27，如有异议请向人事处书面反映。</p>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">
+          <div><span class="mini">申报职称</span><div class="v">教授</div></div>
+          <div><span class="mini">专家评审均分</span><div class="v" style="color:var(--accent)">89.3</div></div>
+          <div><span class="mini">本批排名</span><div class="v">第 4 / 92</div></div>
+          <div><span class="mini">公示状态</span><div class="v">已公示</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="background:#fff;border:1px solid #eee7d9">
+    <div class="card-head"><h2>评审轨迹</h2><div class="right">全程留痕</div></div>
+    <div class="timeline">
+      <div class="tl"><span class="d"></span><div><b>提交申报</b><div class="mini">2026-09-18 10:24 · 提交 6 项材料</div></div></div>
+      <div class="tl"><span class="d"></span><div><b>学院初审通过</b><div class="mini">2026-09-22 15:02 · 李文博：材料真实，同意上报</div></div></div>
+      <div class="tl"><span class="d"></span><div><b>人事处复审通过</b><div class="mini">2026-10-08 09:36 · 张启明：原件抽查一致</div></div></div>
+      <div class="tl"><span class="d"></span><div><b>专家盲审完成</b><div class="mini">2026-10-30 17:40 · 5 位专家，去极值均分 89.3</div></div></div>
+      <div class="tl"><span class="d"></span><div><b>结果公示</b><div class="mini">2026-11-20 10:00 · 公示期 7 天</div></div></div>
+    </div>
+  </div>
+</div>
+
+</div>
+</body></html>

@@ -1,0 +1,148 @@
+/* 全局样式：与 design/design-system.md 的数值一一对应 */
+:root {
+  --brand: #2b4c7e;
+  --brand-700: #1d3557;
+  --brand-100: #e8eef8;
+  --accent: #b23a48;
+  --accent-100: #fbeceb;
+  --t1: #17202e;
+  --t2: #3a4658;
+  --t3: #77839a;
+  --t4: #aab4c5;
+  --line: #e3e8f0;
+  --bg: #f4f6fa;
+  --ok: #2f7d5f;
+  --warn: #c98a18;
+  --danger: #c0453f;
+  --info: #3b6fa8;
+  --shadow: 0 1px 2px rgba(23, 32, 46, 0.05), 0 6px 18px rgba(23, 32, 46, 0.05);
+  --el-color-primary: #2b4c7e;
+  --el-color-primary-light-3: #5c7699;
+  --el-color-primary-light-5: #8b9fba;
+  --el-color-primary-light-7: #bac7d8;
+  --el-color-primary-light-8: #d1dae6;
+  --el-color-primary-light-9: #e8edf4;
+  --el-color-primary-dark-2: #1d3557;
+  --el-color-success: #2f7d5f;
+  --el-color-warning: #c98a18;
+  --el-color-danger: #c0453f;
+  --el-color-info: #77839a;
+  --el-border-radius-base: 6px;
+  --el-font-size-base: 14px;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app { height: 100%; margin: 0; }
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--t2);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.nums { font-variant-numeric: tabular-nums; }
+
+/* ---------- 页头 ---------- */
+.page-head { display: flex; align-items: flex-end; margin-bottom: 16px; }
+.page-head h1 { margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--t1); }
+.page-head p { margin: 4px 0 0; font-size: 13px; color: var(--t3); }
+.page-head .right { margin-left: auto; display: flex; gap: 8px; }
+
+/* ---------- 卡片 ---------- */
+.card { background: #fff; border-radius: 10px; box-shadow: var(--shadow); padding: 18px; }
+.card + .card { margin-top: 16px; }
+.card-head { display: flex; align-items: center; margin-bottom: 14px; }
+.card-head h2 { margin: 0; font-size: 16px; font-weight: 600; color: var(--t1); }
+.card-head .right { margin-left: auto; display: flex; gap: 8px; align-items: center; font-size: 12px; color: var(--t3); }
+
+/* ---------- 指标卡 ---------- */
+.metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.metric { background: #fff; border-radius: 10px; box-shadow: var(--shadow); padding: 14px 16px; display: flex; align-items: center; gap: 12px; }
+.metric .icon { width: 42px; height: 42px; border-radius: 10px; display: grid; place-items: center; background: var(--brand-100); color: var(--brand); font-size: 16px; font-weight: 600; }
+.metric .icon.acc { background: var(--accent-100); color: var(--accent); }
+.metric .icon.blue { background: rgba(59, 111, 168, 0.1); color: var(--info); }
+.metric .icon.green { background: rgba(47, 125, 95, 0.1); color: var(--ok); }
+.metric .value { font-size: 24px; line-height: 28px; font-weight: 600; color: var(--t1); font-variant-numeric: tabular-nums; }
+.metric .label { font-size: 12px; color: var(--t3); }
+
+/* ---------- 搜索区：下拉宽 220px ---------- */
+.filters { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-end; margin-bottom: 16px; }
+.filters .el-select, .filters .el-input { width: 220px; }
+.filters .el-date-editor { width: 260px; }
+
+/* ---------- 表格：表头不固定宽度 ---------- */
+.el-table { font-size: 14px; }
+.el-table th.el-table__cell { background: #f7f9fc !important; color: var(--t2); font-weight: 600; font-size: 13px; height: 44px; }
+.el-table td.el-table__cell { height: 52px; border-bottom: 1px solid #eff3f8; }
+.el-table__inner-wrapper::before { display: none; }
+.el-table .cell { line-height: 1.5; }
+
+.sub { font-size: 12px; color: var(--t3); line-height: 18px; }
+.title-cell b { color: var(--t1); font-weight: 500; }
+.pager { display: flex; justify-content: flex-end; padding-top: 14px; }
+
+/* ---------- 胶囊标签 ---------- */
+.pill { display: inline-flex; align-items: center; height: 22px; padding: 0 10px; border-radius: 11px; font-size: 12px; white-space: nowrap; }
+.pill.success { background: rgba(47, 125, 95, 0.1); color: var(--ok); }
+.pill.warning { background: rgba(201, 138, 24, 0.14); color: #a8730f; }
+.pill.danger { background: rgba(192, 69, 63, 0.1); color: var(--danger); }
+.pill.info { background: rgba(59, 111, 168, 0.1); color: var(--info); }
+.pill.brand { background: var(--brand-100); color: var(--brand); }
+.pill.default { background: #eef1f6; color: #5a6478; }
+.pill.accent { background: var(--accent-100); color: var(--accent); }
+
+/* ---------- 进度条 ---------- */
+.bar { height: 6px; border-radius: 3px; background: #edf1f6; overflow: hidden; width: 88px; display: inline-block; vertical-align: middle; }
+.bar i { display: block; height: 100%; border-radius: 3px; background: var(--brand); }
+.bar i.warn { background: var(--warn); }
+.bar i.full { background: var(--danger); }
+
+/* ---------- 弹窗 ---------- */
+.el-dialog { border-radius: 14px; }
+.el-dialog__header { border-bottom: 1px solid #eff3f8; padding: 16px 22px; margin-right: 0; }
+.el-dialog__title { font-size: 16px; font-weight: 600; color: var(--t1); }
+.el-dialog__body { padding: 20px 24px; }
+.el-dialog__footer { border-top: 1px solid #eff3f8; padding: 14px 22px; }
+
+/* ---------- 表单项 ---------- */
+.el-form-item__label { color: var(--t2); font-size: 13px; }
+.el-input__wrapper, .el-textarea__inner { border-radius: 6px; }
+
+/* ---------- 步骤条（申报进度） ---------- */
+.steps { display: flex; align-items: center; }
+.steps .st { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--t3); white-space: nowrap; flex: 0 0 auto; }
+.steps .dot-s { width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; font-size: 11px; background: #fff; flex: 0 0 22px; }
+.steps .st.done .dot-s { background: var(--brand); border-color: var(--brand); color: #fff; }
+.steps .st.now { color: var(--t1); font-weight: 500; }
+.steps .st.now .dot-s { border-color: var(--brand); color: var(--brand); box-shadow: 0 0 0 4px rgba(43, 76, 126, 0.1); }
+.steps .line { flex: 1 1 12px; min-width: 12px; height: 2px; background: var(--line); margin: 0 8px; }
+.steps .line.done { background: var(--brand); }
+
+/* ---------- 教师门户（米白底 + 衬线标题） ---------- */
+.portal { min-height: 100vh; background: #faf8f4; display: flex; flex-direction: column; }
+.portal-head { height: 62px; background: #fff; border-bottom: 1px solid #eae4d8; display: flex; align-items: center; padding: 0 40px; gap: 28px; flex: 0 0 62px; }
+.portal-head .brand { display: flex; align-items: center; gap: 10px; font-family: 'Songti SC', 'SimSun', serif; font-size: 18px; font-weight: 600; color: var(--brand-700); }
+.portal-head .brand .seal { width: 26px; height: 26px; border-radius: 6px; background: var(--brand); color: #fff; display: grid; place-items: center; font-size: 14px; font-family: sans-serif; }
+.portal-head .links { display: flex; gap: 26px; align-items: center; }
+.portal-head .links a { font-size: 14px; color: var(--t2); padding: 21px 0; border-bottom: 2px solid transparent; }
+.portal-head .links a.on { color: var(--brand); font-weight: 600; border-bottom-color: var(--brand); }
+.portal-body { padding: 26px 40px 40px; max-width: 1180px; margin: 0 auto; width: 100%; }
+.portal-body h1 { font-family: 'Songti SC', 'SimSun', serif; }
+.portal .card { border: 1px solid #eee7d9; box-shadow: none; }
+
+/* ---------- 杂项 ---------- */
+.muted { color: var(--t3); }
+.center { display: grid; place-items: center; }
+.gap14 { gap: 14px; }
+.row-flex { display: flex; align-items: center; gap: 10px; }
+.avatar-cell { display: flex; align-items: center; gap: 8px; }
+.avatar-cell img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; background: var(--brand-100); }
+.thumb { width: 68px; height: 46px; border-radius: 6px; object-fit: cover; background: var(--brand-100); display: block; }
+.rank { width: 22px; height: 22px; border-radius: 50%; background: var(--brand-100); color: var(--brand); display: inline-grid; place-items: center; font-size: 12px; font-weight: 600; }
+.rank.top { background: var(--accent-100); color: var(--accent); }

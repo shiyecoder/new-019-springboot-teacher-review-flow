@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>评审工作台 · 职称评审系统设计稿</title>
+<link rel="stylesheet" href="base.css">
+<style></style>
+</head>
+<body>
+
+<div class="shell">
+  <aside class="side ">
+    <div class="logo"><span class="mark">评</span><span>职称评审<small>REVIEW &amp; SCORE</small></span></div>
+    <nav class="nav"><div class="item on"><a href="admin-dashboard.html">工作台</a></div>
+<div class="item"><a href="hr-notice.html">评审通知</a></div>
+<div class="item"><a href="college-audit.html">学院初审</a></div>
+<div class="item"><a href="hr-audit.html">人事复审</a></div>
+<div class="item"><a href="hr-draw.html">专家抽取</a></div>
+<div class="item"><a href="hr-result.html">结果汇总</a></div>
+<div class="group">系统管理</div>
+<div class="item"><a href="system-users.html">用户与角色</a></div>
+<div class="item"><a href="system-roles.html">角色与菜单</a></div>
+<div class="group">内容与审计</div>
+<div class="item"><a href="teacher-home.html">公告与通知</a></div></nav>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="crumb">职称评审 / <b>评审工作台</b></div>
+      <div class="chip">2026 年度职称评审 · 第一批</div>
+      <div class="spacer"></div>
+      <div class="who"><img class="ava" src="../../uploads/seed/avatar/01.jpg" alt=""><span>张启明</span></div>
+    </header>
+    <div class="content">
+<div class="page-head"><div><h1>评审工作台</h1><p>2026 年度教师职称评审 · 第一批 · 数据截至 2026-11-01 09:30</p></div><div class="right"><button class="btn ghost">导出报表</button><button class="btn primary">发布评审通知</button></div></div>
+<div class="metrics" style="margin-bottom:14px">
+  <div class="metric"><div class="icon">报</div><div><div class="value nums">186</div><div class="label">本批申报总数</div></div></div>
+  <div class="metric"><div class="icon blue">审</div><div><div class="value nums">92</div><div class="label">学院初审通过</div></div></div>
+  <div class="metric"><div class="icon acc">专</div><div><div class="value nums">28</div><div class="label">在库评审专家</div></div></div>
+  <div class="metric"><div class="icon green">评</div><div><div class="value nums">74</div><div class="label">已完成打分</div></div></div>
+</div>
+<div class="chart-grid" style="grid-template-columns:1.35fr 1fr 1fr">
+  <div class="chart-card"><h3>各月申报量</h3><div class="hint">按提交时间统计 · 近 9 个月</div><div class="bars"><span style="height:38%" class=""></span><span style="height:52%" class=""></span><span style="height:46%" class=""></span><span style="height:61%" class=""></span><span style="height:74%" class=""></span><span style="height:58%" class=""></span><span style="height:88%" class="hi"></span><span style="height:66%" class=""></span><span style="height:41%" class=""></span></div></div>
+  <div class="chart-card"><h3>审核阶段分布</h3><div class="hint">当前 186 份材料所处节点</div>
+    <div class="donut"><div class="donut-txt">186</div></div>
+    <div class="legend"><span><i class="dot" style="background:var(--brand)"></i>已通过 62%</span><span><i class="dot" style="background:var(--accent)"></i>审核中 21%</span><span><i class="dot" style="background:#cbd6e6"></i>待提交 17%</span></div>
+  </div>
+  <div class="chart-card"><h3>申报职称级别</h3><div class="hint">正高 / 副高 / 中级</div>
+    <div class="bar-h"><span style="width:52px">正高</span><span class="track"><i style="width:28%"></i></span><span class="nums">28</span></div>
+    <div class="bar-h"><span style="width:52px">副高</span><span class="track"><i style="width:100%;background:var(--accent)"></i></span><span class="nums">98</span></div>
+    <div class="bar-h"><span style="width:52px">中级</span><span class="track"><i style="width:61%"></i></span><span class="nums">60</span></div>
+    <div class="hint" style="margin-top:14px">通过率 62.4% · 较上批 +4.1pt</div>
+    <div class="bars" style="height:44px;margin-top:6px"><span style="height:40%"></span><span style="height:70%"></span><span style="height:56%"></span><span style="height:90%"></span><span style="height:62%"></span><span style="height:78%"></span></div>
+  </div>
+</div>
+<div class="chart-grid" style="grid-template-columns:1fr 1fr 1fr;margin-top:14px">
+  <div class="chart-card"><h3>各学院初审通过率</h3><div class="hint">低于 60% 的学院需重点跟进</div><div class="bar-h"><span style="width:96px;color:var(--t2)">马克思主义学院</span><span class="track"><i style="width:86%"></i></span><span class="nums">86%</span></div><div class="bar-h"><span style="width:96px;color:var(--t2)">文学院</span><span class="track"><i style="width:74%"></i></span><span class="nums">74%</span></div><div class="bar-h"><span style="width:96px;color:var(--t2)">数学与统计学院</span><span class="track"><i style="width:68%"></i></span><span class="nums">68%</span></div><div class="bar-h"><span style="width:96px;color:var(--t2)">计算机学院</span><span class="track"><i style="width:61%"></i></span><span class="nums">61%</span></div><div class="bar-h"><span style="width:96px;color:var(--t2)">外国语学院</span><span class="track"><i style="width:48%"></i></span><span class="nums">48%</span></div></div>
+  <div class="chart-card"><h3>专家评分分布</h3><div class="hint">去极值后平均分区间</div>
+    <div class="bars" style="height:74px"><span style="height:22%"></span><span style="height:46%"></span><span style="height:80%"></span><span style="height:100%" class="hi"></span><span style="height:64%"></span><span style="height:38%"></span><span style="height:16%"></span></div>
+    <div class="legend" style="justify-content:space-between"><span>60 以下</span><span>70-79</span><span>80-89</span><span>90 以上</span></div>
+  </div>
+  <div class="chart-card"><h3>评审进度</h3><div class="hint">专家打分完成情况</div>
+    <div class="bar-h"><span style="width:66px">已提交</span><span class="track"><i style="width:74%"></i></span><span class="nums">74</span></div>
+    <div class="bar-h"><span style="width:66px">评审中</span><span class="track"><i style="width:18%;background:var(--warn)"></i></span><span class="nums">18</span></div>
+    <div class="bar-h"><span style="width:66px">未开始</span><span class="track"><i style="width:8%;background:var(--t4)"></i></span><span class="nums">8</span></div>
+    <div class="hint" style="margin-top:12px">距公示截止还有 <b style="color:var(--accent)">9</b> 天</div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+</body></html>

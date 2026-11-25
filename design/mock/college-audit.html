@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>学院初审 · 职称评审系统设计稿</title>
+<link rel="stylesheet" href="base.css">
+<style></style>
+</head>
+<body>
+
+<div class="shell">
+  <aside class="side green">
+    <div class="logo"><span class="mark">评</span><span>职称评审<small>REVIEW &amp; SCORE</small></span></div>
+    <nav class="nav"><div class="item on"><a href="college-audit.html">学院初审</a></div>
+<div class="item"><a href="admin-dashboard.html">学院统计</a></div>
+<div class="item"><a href="hr-notice.html">评审通知</a></div></nav>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="crumb">职称评审 / <b>学院初审</b></div>
+      <div class="chip">文学院 · 初审员</div>
+      <div class="spacer"></div>
+      <div class="who"><img class="ava" src="../../uploads/seed/avatar/03.jpg" alt=""><span>李文博</span></div>
+    </header>
+    <div class="content">
+<div class="page-head"><div><h1>学院初审</h1><p>仅显示本学院（文学院）申报材料，点击「初审」逐项核验真实性</p></div><div class="right"><button class="btn ghost">导出本学院</button></div></div>
+<div class="metrics" style="margin-bottom:16px">
+  <div class="metric"><div class="icon">待</div><div><div class="value nums">3</div><div class="label">待我审核</div></div></div>
+  <div class="metric"><div class="icon green">通</div><div><div class="value nums">18</div><div class="label">已通过</div></div></div>
+  <div class="metric"><div class="icon acc">退</div><div><div class="value nums">2</div><div class="label">已退回补正</div></div></div>
+  <div class="metric"><div class="icon blue">率</div><div><div class="value nums">90.0%</div><div class="label">学院初审通过率</div></div></div>
+</div>
+<div class="card">
+  <div class="filters">
+    <div class="field"><label>申报职称</label><div class="sel">全部职称</div></div>
+    <div class="field"><label>审核状态</label><div class="sel">待审</div></div>
+    <div class="field"><label>教师姓名</label><div class="in" style="color:var(--t4)">输入姓名检索</div></div>
+    <div class="field"><label>&nbsp;</label><button class="btn primary">查询</button></div>
+  </div>
+  <table>
+    <thead><tr><th>申报人</th><th>申报职称</th><th class="ctr">材料数</th><th>提交时间</th><th>资格预检</th><th>审核状态</th><th style="width:130px">操作</th></tr></thead>
+    <tbody><tr>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/06.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">王慧敏</b><div class="sub">文学院</div></div></div></td>
+      <td><span class="pill brand">副教授</span></td>
+      <td class="ctr nums">4</td>
+      <td class="nums">2026-09-18 10:24</td>
+      <td><span class="nums">92</span><div class="sub">预检</div></td>
+      <td><span class="pill warning">待审</span></td>
+      <td><span class="lnk">初审</span><span class="lnk">材料</span></td>
+    </tr><tr>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/04.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">刘志远</b><div class="sub">计算机学院</div></div></div></td>
+      <td><span class="pill brand">副教授</span></td>
+      <td class="ctr nums">5</td>
+      <td class="nums">2026-09-17 16:02</td>
+      <td><span class="nums">88</span><div class="sub">预检</div></td>
+      <td><span class="pill warning">待审</span></td>
+      <td><span class="lnk">初审</span><span class="lnk">材料</span></td>
+    </tr><tr>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/07.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">赵文倩</b><div class="sub">外国语学院</div></div></div></td>
+      <td><span class="pill brand">教授</span></td>
+      <td class="ctr nums">6</td>
+      <td class="nums">2026-09-16 09:41</td>
+      <td><span class="nums">95</span><div class="sub">预检</div></td>
+      <td><span class="pill warning">待审</span></td>
+      <td><span class="lnk">初审</span><span class="lnk">材料</span></td>
+    </tr><tr>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/09.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">孙浩然</b><div class="sub">数学与统计学院</div></div></div></td>
+      <td><span class="pill brand">副教授</span></td>
+      <td class="ctr nums">3</td>
+      <td class="nums">2026-09-15 14:10</td>
+      <td><span class="nums">90</span><div class="sub">预检</div></td>
+      <td><span class="pill success">已通过</span></td>
+      <td><span class="lnk">查看</span><span class="lnk">材料</span></td>
+    </tr><tr>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/02.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">周雅琴</b><div class="sub">马克思主义学院</div></div></div></td>
+      <td><span class="pill brand">教授</span></td>
+      <td class="ctr nums">5</td>
+      <td class="nums">2026-09-14 11:35</td>
+      <td><span class="nums">97</span><div class="sub">预检</div></td>
+      <td><span class="pill success">已通过</span></td>
+      <td><span class="lnk">查看</span><span class="lnk">材料</span></td>
+    </tr><tr>
+      <td><div class="avatar-cell"><img src="../../uploads/seed/avatar/10.jpg" alt=""><div><b style="color:var(--t1);font-weight:500">吴敏</b><div class="sub">文学院</div></div></div></td>
+      <td><span class="pill brand">讲师</span></td>
+      <td class="ctr nums">3</td>
+      <td class="nums">2026-09-12 15:48</td>
+      <td><span class="nums">61</span><div class="sub">预检</div></td>
+      <td><span class="pill danger">已退回</span></td>
+      <td><span class="lnk">查看</span><span class="lnk">材料</span></td>
+    </tr></tbody>
+  </table>
+  <div class="pager"><span>共 23 条</span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">3</span><span class="pg">›</span><span>10 条/页</span></div>
+</div>
+
+    </div>
+  </div>
+</div>
+</body></html>
